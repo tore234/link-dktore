@@ -1,0 +1,79 @@
+{
+  "profile": {
+    "brand": "DKTore",
+    "alias": "DKTore",
+    "tagline": "Developer · Gamer · History"
+  },
+  "links": [
+    {
+      "id": "tiktok-main",
+      "group": "Contenido",
+      "name": "TikTok · DKTore",
+      "description": "@dktore1 · Clips, gaming y contenido principal.",
+      "url": "https://www.tiktok.com/@dktore1",
+      "icon": "fa-brands fa-tiktok",
+      "accent": "#b1142d",
+      "accentLight": "#f0dce1"
+    },
+    {
+      "id": "youtube-main",
+      "group": "Video",
+      "name": "YouTube · DKTore",
+      "description": "Videos, proyectos y contenido largo.",
+      "url": "https://www.youtube.com/channel/UC8Xnxa3TLyU0HM2x7Bq5O7g",
+      "icon": "fa-brands fa-youtube",
+      "accent": "#8f101d",
+      "accentLight": "#ffdddd"
+    },
+    {
+      "id": "instagram",
+      "group": "Social",
+      "name": "Instagram · DKTore",
+      "description": "@dktore1 · Fotografías, updates y contenido visual.",
+      "url": "https://www.instagram.com/dktore1/",
+      "icon": "fa-brands fa-instagram",
+      "accent": "#70324b",
+      "accentLight": "#ead6de"
+    },
+    {
+      "id": "facebook",
+      "group": "Social",
+      "name": "Facebook · DKTore",
+      "description": "Perfil y publicaciones de DKTore.",
+      "url": "https://www.facebook.com/dk.tore.2025/",
+      "icon": "fa-brands fa-facebook-f",
+      "accent": "#263d68",
+      "accentLight": "#d9e4ff"
+    },
+    {
+      "id": "tiktok-dev",
+      "group": "Desarrollo",
+      "name": "TikTok · DKTore Dev",
+      "description": "@dktoredev1 · Programación, proyectos y desarrollo.",
+      "url": "https://www.tiktok.com/@dktoredev1",
+      "icon": "fa-solid fa-code",
+      "accent": "#4d1f5c",
+      "accentLight": "#eadbf0"
+    },
+    {
+      "id": "youtube-dev",
+      "group": "Desarrollo",
+      "name": "YouTube · DKTore Dev",
+      "description": "@DKTore_Dev · Desarrollo, programación y proyectos.",
+      "url": "https://www.youtube.com/@DKTore_Dev",
+      "icon": "fa-brands fa-youtube",
+      "accent": "#641226",
+      "accentLight": "#ffdce4"
+    },
+    {
+      "id": "history",
+      "group": "History",
+      "name": "YouTube · DKTore History",
+      "description": "@DktoreHistory · Historia, relatos y contenido narrativo.",
+      "url": "https://www.youtube.com/@DktoreHistory",
+      "icon": "fa-solid fa-landmark",
+      "accent": "#5e101b",
+      "accentLight": "#ead7d9"
+    }
+  ]
+}
